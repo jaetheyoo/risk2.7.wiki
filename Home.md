@@ -21,6 +21,8 @@ Destroyer (Goliath)
 
 After 1hr of game-time, rebels will now spawn 1 Rebel War Machine (Protoss Reaver) with 3 scarabs that deal 500 damage each
 
+Reimplemented Hyper Triggers
+
 ---
 # Update 2.7.0 [Spec Ops]
 
