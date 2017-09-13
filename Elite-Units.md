@@ -30,7 +30,7 @@ Build a **Protoss Arbiter** from Stargate
 * COST: 25 min, 5 gas
 * HP: 3000
 * Attack: 100 (+10)
-* Abilities: **Chitinous Plating** (+2 armor) and **Anabolic Synthesis** (faster movement) must be researched at** Juggernaut Protocol** (Zerg Hive)
+* Abilities: **Chitinous Plating** (+2 armor) and **Anabolic Synthesis** (faster movement) must be researched at **Juggernaut Protocol** (Zerg Hive)
 * Strengths: fast movement (once upgraded) and tankiness makes it great for breaking tank lines late-game 
 * Weaknesses: low dps and large size make it weak without supporting damage
 
