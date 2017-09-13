@@ -5,6 +5,7 @@
 
 ![](https://vignette.wikia.nocookie.net/starcraft/images/7/71/Ghost_SC-G_Cncpt1.jpg/revision/latest/scale-to-width-down/180?cb=20081117045816)
 ### Special Ops (Terran Ghost)
+Build a Protoss Scout from Stargate
 * COST: 15 min, 5 gas
 * HP: 1500
 * Attack: 125 (+10)
@@ -15,6 +16,7 @@
 
 ![](https://img12.deviantart.net/c7e3/i/2006/282/5/c/terran_firebat_by_sevenmelons83.jpg)
 ### Commando (Terran Firebat)
+Build a Protoss Carrier from Stargate
 * COST: 20 min, 5 gas
 * HP: 2000
 * Attack: 100 x 2 (+5 x 2) with splash
@@ -24,6 +26,7 @@
 
 ![](https://static.giantbomb.com/uploads/original/6/66388/1750521-attachment.php___copy.jpg)
 ## Siege Breaker (Zerg Ultralisk)
+Build a Protoss Arbiter from Stargate
 * COST: 25 min, 5 gas
 * HP: 3000
 * Attack: 100 (+10)
