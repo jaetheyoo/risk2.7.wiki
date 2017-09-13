@@ -3,6 +3,25 @@ Welcome to the risk2.7 wiki!
 Here you can find dev updates and unit descriptions.
 
 ---
+# Update 2.7.1 [Elite]
+## MOTIVATION: 
+* Create more interesting play with mixed unit compositions and more micro
+* Break late-game stalemates
+* Change the viability of the mech-only death-ball
+* New units for purchase in Stargate now featured in the wiki! 
+
+## Balance Changes
+Tank
+* Siege Health from 666 to 1000 
+* Un-sieged mode weapon upgrade from +10 damage to +5 damage
+Mech weapons upgrades were a bit too strong: with 1 upgrade, you could improve two of the strongest units in the game
+
+Destroyer (Goliath)
+* Weapon upgrade from +20 damage to +10 damage
+
+After 1hr of game-time, rebels will now spawn 1 Rebel War Machine (Protoss Reaver) with 3 scarabs that deal 500 damage each
+
+---
 # Update 2.7.0 [Spec Ops]
 
 ## MOTIVATION: 
